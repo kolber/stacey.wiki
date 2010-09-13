@@ -1,10 +1,1 @@
-Stacey is an easier way to create a portfolio site.
-No database setup or installation files, simply drop the application on a server and it runs. Your content is managed by creating folders and editing text files. No login screens, no ‘cms’.
-
-Stacey is currently under pretty heavy development and is moving from being a useful, simple system for managing portfolio content to becoming a more dynamic, flexible templating system.
-See the "roadmap":http://wiki.github.com/kolber/stacey/roadmap.
-
-You can read more about how it works on the main website:
-"Installation":http://staceyapp.com/installation.html
-"Content Editing":http://staceyapp.com/content-editing.html
-"Template Editing":http://staceyapp.com/template-editing.html
+—
