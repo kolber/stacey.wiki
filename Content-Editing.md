@@ -23,8 +23,8 @@ You can read more about text files & UTF-8 encoding on Wikipedia.
 Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.txt` file should match up with a file in the `/templates` folder, as this is how stacey knows which template to use for each page. 
 
 ## How variables are created:
-1. Browser hits http://yourdomain.com/?/about/.
-2. Stacey reads the appropriate content file /content/3.about/content.txt.
+1. Browser hits `http://yourdomain.com/?/about/`.
+2. Stacey reads the appropriate content file `/content/3.about/content.txt`.
 
     ````
     title: About Title
@@ -33,8 +33,8 @@ Each folder which is to be displayed as a page should have a `.txt` file inside 
     Lorem ipsum.
     ````
 
-3. Two variables are extracted from the keys & values from within the .txt file: @title & @content. These will be available for use within the templates.
-4. Stacey finds the matching template file, in this case, /templates/content.html
+3. Two variables are extracted from the keys & values from within the `.txt` file: `page.title` & `page.content`. These will be available for use within the templates.
+4. Stacey finds the matching template file, in this case, `/templates/content.html`
 5. Stacey replaces the variables in the template and outputs the final html.
 
 So this template code:
@@ -69,7 +69,7 @@ The keys match up with variable markers in the template files which get replaced
 A key may only contain the following characters: `abcdefghijklmnopqrstuvwxyz0123456789_`
 
 Essentially, lowercase latin alphanumeric characters and underscores.
-Or, for the more technically inclined, anything which can be matched by the following regular expression: /[a-z0-9_]+?:/
+Or, for the more technically inclined, anything which can be matched by the following regular expression: `/[a-z0-9_]+?:/`
 
 A standard content file looks something like this:
 
@@ -104,9 +104,10 @@ date: ...
 
 ## page.path
 Additionally, the @path variable is exposed to your content files, which is useful for linking to assets within the current folder.
+
 It will output the relative path to the containing folder of the current page.
 
-ie. ../content/4.projects/10.project-1/
+_ie. `../content/4.projects/10.project-1/`_
 
 ## page.bypass_cache
 To bypass the cache for a specific page, you can add bypass_cache: true to its text file. Any requests to this page will no longer be cached. This is useful for pages which use randomised variables or php code.
@@ -146,5 +147,5 @@ content:
 ### Markdown References
 Stacey uses [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/) which is a php-specific version of Markdown. It also adds some of its own functionality, such as fenced code blocks and header ids, so you should refer to its documentation as well as that of the original Markdown.
 
-[Markdown Documentation](http://daringfireball.net/projects/markdown/syntax/)
-[PHP Markdown Extra Documentation](http://michelf.com/projects/php-markdown/extra/)
+* [Markdown Documentation](http://daringfireball.net/projects/markdown/syntax/)
+* [PHP Markdown Extra Documentation](http://michelf.com/projects/php-markdown/extra/)
