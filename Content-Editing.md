@@ -20,7 +20,10 @@ Any decent text editor will give you the option to edit and save your text files
 You can read more about text files & UTF-8 encoding on Wikipedia.
 
 ## Editing content
-Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.txt` file should match up with a file in the `/templates` folder, as this is how stacey knows which template to use for each page. 
+Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.txt` file should match up with a file in the `/templates` folder, as this is how stacey knows which template to use for each page.
+
+![](http://staceyapp.com/images/projects-contents-file.png)
+![](http://staceyapp.com/images/template-selected.png)
 
 ## How variables are created:
 1. Browser hits `http://yourdomain.com/?/about/`.
