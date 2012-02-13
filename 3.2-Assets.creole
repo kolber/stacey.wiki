@@ -2,7 +2,7 @@ In addition to any images or videos, stacey will also recognise any asset types 
 
 For example, this page:
 
-{{http://staceyapp.com/images/asset-file-listing.png|}}
+|{{http://staceyapp.com/images/asset-file-listing.png|}}
 
 Will create the following collections:
 
