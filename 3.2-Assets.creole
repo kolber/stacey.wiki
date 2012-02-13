@@ -39,7 +39,7 @@ You can also create specific, named, collections of assets. Stacey will recognis
 
 This directory structure:
 
-{{http://staceyapp.com/images/asset-collection-list.png|}}
+|{{http://staceyapp.com/images/asset-collection-list.png|}}
 
 Will create the following asset collections:
 
