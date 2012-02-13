@@ -34,7 +34,7 @@ foreach $mp3 do
 endforeach
 }}}
 
-## Asset Collections
+==Asset Collections==
 You can also create specific, named, collections of assets. Stacey will recognise any folders beginning with an underscore as asset collections. These collections can be referenced using the name of the folder prefixed with a {{{$}}} character. Eg. 
 
 This directory structure:
