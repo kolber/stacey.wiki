@@ -11,4 +11,4 @@ Stacey provides collections of related pages and assets which can be looped over
 
 == Assets Collections ==
 |{{{$images}}}, {{{$video}}} |Will output a list of all images or video files associated with this page (ie. sitting in the same folder as the page’s .txt file). If there are no matching assets, these collections will be empty.
-|{{{$html}}}, {{{$swf}}}, {{{$mp3}}}, {{{$pdf}}}, etc. |Additionally, stacey will create a collection for any file type (other than .txt files) that it finds within the page’s folder. Read more about asset types.
+|{{{$html}}}, {{{$swf}}}, {{{$mp3}}}, {{{$pdf}}}, etc. |Additionally, stacey will create a collection for any file type (other than .txt files) that it finds within the page’s folder. Read more about [[assets]] types.
