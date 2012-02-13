@@ -109,6 +109,6 @@ Stacey knows how to construct a few asset types by default. Each type will be as
 |{{{@url}}} |The relative path to this file from the current page.
 
 ===IPTC metadata===
-The [[http://www.iptc.org/cms/site/index.html?channel=CH0098|IPTC metadata]] standard allows read/write metadata to be attached directly to image files (generally copyright information, author name and the like). Stacey will extract parts of this data and make it available to the templates.
+The [[IPTC metadata|http://www.iptc.org/cms/site/index.html?channel=CH0098]] standard allows read/write metadata to be attached directly to image files (generally copyright information, author name and the like). Stacey will extract parts of this data and make it available to the templates.
 
-Currently the supported fields are @title, @description & @keywords. You can attach and edit IPTC metadata using a variety of programs — two free options are [[http://www.stalkingwolf.net/software/cocoviewx/|CocoViewX]] (for mac) & [[http://www.irfanview.com/|Infraview]] (for windows)
+Currently the supported fields are {{{@title}}}, {{{{@description}}} & {{{@keywords}}}. You can attach and edit IPTC metadata using a variety of programs — two free options are [[CocoViewX|http://www.stalkingwolf.net/software/cocoviewx/]] (for mac) & [[Infraview|http://www.irfanview.com/]] (for windows)
