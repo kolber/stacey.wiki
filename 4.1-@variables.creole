@@ -23,3 +23,10 @@ These are created for each page within the site.
 |{{{@site_updated}}} |Will output the date the site was last edited in the RFC 3339 format (ie. 2009-12-12T17:34:23+11:00).
 |{{{@updated}}} |Will output the date the current page was last edited in the RFC 3339 format (ie. 2009-12-12T17:34:23+11:00).
 |{{{@stacey_version}}} |Will output the version of stacey you are running (ie. 2.0).
+
+
+=== Text-file variables ===
+These variables can be used from within your text files.
+
+|{{{@path}}} |Will output the full file system path to the current page. (ie. /content/3.about)
+|{{{@bypass_cache}}} |If set, this will bypass stacey's caching mechanisms for this page.
