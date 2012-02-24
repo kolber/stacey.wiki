@@ -4,39 +4,38 @@ In fact, this is how the default RSS feed is built. The {{{/content/feed}}} dire
 
 So, if you wanted to switch out Atom for the {{{RSS2}}} format, your {{{/templates/feed.atom}}} template could be renamed to {{{feed.rss}}} and changed to look something like this:
 
-{{{
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
-    <title>@name's @feed_name</title>
-    <link>http://@base_url/@permalink/</link>
-    <description>@description</description>
+    <title>{{ page.name }}'s {{ page.feed_name }}</title>
+    <link>http://{{ page.base_url }}/ {{ page.permalink }}/</link>
+    <description>{{ page.description }}</description>
 
-  :feed_loop
+    {% include 'partials/feed/feed_loop.atom' %}
 
   </channel>
 </rss>
-}}}
+```
 
 Additionally, if clean urls are enabled, stacey creates file extension shortcuts for all the file types listed above. This means rather than having to point to http://yourdomain.com/feed/, you could shortcut this to http://yourdomain.com/feed.atom.
 
 ===Cleaning JSON===
 Stacey will also automatically compress and strip any trailing commas from JSON templates. So, the following template:
 
-{{{
-get "/" do
+```js
+{% set page = get('/') %}
 {
   "pages": [
-    foreach $children do
-      { "title": "@title" },
-    endforeach
+    {% for page in page.children %}
+      { "title": "{{ page.title }}" },
+    {% endfor %}
   ]
 }
-end
-}}}
+```
 
 Will render as:
 
-{{{
+```js
 {"pages":[{"title":"Projects"},{"title":"About"},{"title":"Contact"}]}
-}}}
+```
