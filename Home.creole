@@ -9,7 +9,7 @@ Stacey handles all the dynamic parts like creating breadcrumbs, navigation lists
 
 There are a few simple portfolio-style templates provided to give an idea of how the system works, but don’t let that mislead you, stacey is flexible enough to build sites of significant complexity.
 
-== Index
+== Documentation
 # [[Installation]]
 # [[Creating Pages]]
 ## [[Content Editing]]
