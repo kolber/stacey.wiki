@@ -1,3 +1,5 @@
+Follow these steps:
+
 == Step 1
 Log into your server using the FTP details provided by your host.
 
