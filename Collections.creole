@@ -1,4 +1,3 @@
-
 Stacey provides collections of related pages and assets which can be looped over from within the templates.
 
 |{{{ page.root }}} |Will list each top-level page within {{{ /content }}}.
