@@ -1,4 +1,4 @@
-Each folder within `/content` which contains a `.txt` file will become a page. So to create a new page, you just have to make a new folder then create a `.txt` file within it. The name of the `.txt` file will tell stacey which template it should use for that page.
+Each folder within `/content` which contains a `.yml` file will become a page. So to create a new page, you just have to make a new folder then create a `.yml` file within it. The name of the `.yml` file will tell stacey which template it should use for that page.
 
 By default, pages are listed in numeric order using a numbered prefix on the folder name (`1.` `2.` `3.`, etc.). The url used to access each page will be the folder name without the number and dot.
 
