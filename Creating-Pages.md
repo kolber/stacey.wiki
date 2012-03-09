@@ -28,20 +28,3 @@ In addition, stacey will recognise any other assets placed within a page’s fol
 
 ## Thumbnails
 Each page can also have its own thumbnail. They can be added by placing a image file named thumb (.gif, .jpg or .png) within the page’s folder.
-
-In the default templates, thumbnails are hidden using css. To turn their display back on you need to edit the main css file (in `/public/docs/css/screen.css`). 
-
-![ ](http://staceyapp.com/images/css-file-location.png)
-
-towards the bottom of the file, find the line that reads:
-
-````
-img.project-thumb { ... display: none; }
-````
-
-and change it to read:
-
-````
-img.project-thumb { ... display: inline; }
-````
-Your thumbnails can be any size you like, but on the default template are designed to be relatively small.
