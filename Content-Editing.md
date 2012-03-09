@@ -108,7 +108,7 @@ Because Markdown ignores html, if you prefer, you can use standard markup in pla
  ```yaml
  date: 2009, June
 
- content:
+ content: |
    <h1>Title</h1>
    <p>First content paragraph.</p>
    <p>Second content paragraph.</p>
