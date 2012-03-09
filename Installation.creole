@@ -9,7 +9,7 @@ Your web directory should now look like this.
 |{{http://staceyapp.com/images/ftp-parent-list.png|Step 2}}
 
 == Step 3
-Go into the {{{/app}}} folder and change the permissions on the {{{_cache}}} folder to be {{{777}}} (completely public).
+Go into the {{{/app}}} folder and change the permissions on each of the folders inside the {{{_cache}}} folder to be {{{777}}} (completely public).
 |{{http://staceyapp.com/images/ftp-app-list.png|Step 3}}
 
 == Step 4
