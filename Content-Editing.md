@@ -91,7 +91,7 @@ This:
  date: 2009, June
 
  content: |
-   ## A Title
+    ## A Title
     
     First content paragraph.
 
