@@ -1,26 +1,5 @@
-Within the `/content` directory, there is a file named `_shared.yml`.
-
-If you open it up with a text editor, you should see:
-
- ```yaml
- name: Name
-
- profession: Graphic Designer
-
- email: hi@yourdomain.com
- ```
-
-Replace the highlighted data with your own details.
-
-## Text file encoding
-All of your `.yml` files should be encoded using `UTF-8`. In addition to ensuring no strange characters are inserted which could break stacey’s rendering engine, this will also allow you to use special characters such as `ö`, `—` or double-byte characters such as `照` or `ラ`.
-
-Any decent text editor will give you the option to edit and save your yaml files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
-
-You can read more about yaml & UTF-8 encoding on Wikipedia.
-
 ## Editing content
-Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.yml` file should match up with a file in the `/templates` folder, as this is how Stacey knows which template to use for each page.
+Each folder which is to be displayed as a page should have a `.yml` file inside it (even if this file is empty). The name of the `.yml` file should match up with a file in the `/templates` folder, as this is how Stacey knows which template to use for each page.
 
 ![](http://staceyapp.com/images/projects-contents-file.png)
 ![](http://staceyapp.com/images/template-selected.png)
@@ -78,14 +57,11 @@ A standard content file looks something like this:
    Lorem ipsum dolor...
  ```
 
-### Empty Values
-If you want one of the values to be empty, leave a space after the colon.
+### The YAML format
 
- ```yaml
- title: 
+Content files are all parsed as YAML.
 
- date: ...
- ```
+[The YAML cookbook for Ruby](http://yaml.org/YAML_for_ruby.html) gives an nice overview of the capabilities of the YAML format.
 
 ## path
 Additionally, the `path` variable is exposed to your content files, which is useful for linking to assets within the current folder.
@@ -143,3 +119,10 @@ Stacey uses [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/
 
 * [Markdown Documentation](http://daringfireball.net/projects/markdown/syntax/)
 * [PHP Markdown Extra Documentation](http://michelf.com/projects/php-markdown/extra/)
+
+## Text file encoding
+All of your `.yml` files should be encoded using `UTF-8`. In addition to ensuring no strange characters are inserted which could break stacey’s rendering engine, this will also allow you to use special characters such as `ö`, `—` or double-byte characters such as `照` or `ラ`.
+
+Any decent text editor will give you the option to edit and save your yaml files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
+
+You can read more about [yaml](http://en.wikipedia.org/wiki/YAML) & [UTF-8](http://en.wikipedia.org/wiki/Utf-8) encoding on Wikipedia.
