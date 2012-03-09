@@ -91,6 +91,8 @@ This:
  date: 2009, June
 
  content: |
+   ## A Title
+    
     First content paragraph.
 
     Second content paragraph.
@@ -100,7 +102,7 @@ will become:
 
  ```
  page.date => 2009, June
- page.content => <h1>Title</h1> <p>First content paragraph.</p><p>Second content paragraph.</p>
+ page.content => <h2>A Title</h2> <p>First content paragraph.</p><p>Second content paragraph.</p>
  ```
 
 Because Markdown ignores html, if you prefer, you can use standard markup in place of Markdown. The keys & values mentioned above could just as easily be written out as:
@@ -109,7 +111,7 @@ Because Markdown ignores html, if you prefer, you can use standard markup in pla
  date: 2009, June
 
  content: |
-   <h1>Title</h1>
+   <h2>A Title</h2>
    <p>First content paragraph.</p>
    <p>Second content paragraph.</p>
  ```
