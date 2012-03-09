@@ -1,4 +1,4 @@
-Within the templates files, we also have access to any variables defined within the .txt file that corresponds to the current page. These can be accessed directly on the page object. ie. {{{ {{ page.title }} }}}
+Within the templates files, we also have access to any variables defined within the .yml file that corresponds to the current page. These can be accessed directly on the page object. ie. {{{ {{ page.title }} }}}
 
 In addition, any variables defined in {{{ /content/_shared.yml }}} are available within all template files.
 
