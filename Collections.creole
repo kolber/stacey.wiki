@@ -10,6 +10,6 @@ Stacey provides collections of related pages and assets which can be looped over
 |{{{ page.previous_sibling }}} |Constructs a reference to the previous page sitting at the same level as the current page (in numeric order).
 
 == Assets Collections ==
-|{{{ page.files }}} |A collection of all files (of any type except {{{ .txt }}}) associated with the page.
+|{{{ page.files }}} |A collection of all files (of any type except {{{ .yml }}}) associated with the page.
 |{{{ page.images }}}, {{{ page.video }}} |Will output a list of all images or video files associated with this page (ie. sitting in the same folder as the page’s .txt file). If there are no matching assets, these collections will be empty.
 |{{{ page.html }}}, {{{ page.swf }}}, {{{ page.mp3 }}}, {{{ page.pdf }}}, etc. |Additionally, stacey will create a unique collection for any file type (other than .txt files) that it finds within the page’s folder.
