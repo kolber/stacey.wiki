@@ -1,38 +1,38 @@
-Within the `/content` directory, there is a file named `_shared.txt`.
+Within the `/content` directory, there is a file named `_shared.yml`.
 
 If you open it up with a text editor, you should see:
 
  ```yaml
  name: Name
- ---
+
  profession: Graphic Designer
- ---
+
  email: hi@yourdomain.com
  ```
 
 Replace the highlighted data with your own details.
 
 ## Text file encoding
-All of your `.txt` files should be encoded using `UTF-8`. In addition to ensuring no strange characters are inserted which could break stacey’s rendering engine, this will also allow you to use special characters such as `ö`, `—` or double-byte characters such as `照` or `ラ`.
+All of your `.yml` files should be encoded using `UTF-8`. In addition to ensuring no strange characters are inserted which could break stacey’s rendering engine, this will also allow you to use special characters such as `ö`, `—` or double-byte characters such as `照` or `ラ`.
 
-Any decent text editor will give you the option to edit and save your text files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
+Any decent text editor will give you the option to edit and save your yaml files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
 
-You can read more about text files & UTF-8 encoding on Wikipedia.
+You can read more about yaml & UTF-8 encoding on Wikipedia.
 
 ## Editing content
-Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.txt` file should match up with a file in the `/templates` folder, as this is how stacey knows which template to use for each page.
+Each folder which is to be displayed as a page should have a `.txt` file inside it (even if this text file is empty). The name of the `.yml` file should match up with a file in the `/templates` folder, as this is how Stacey knows which template to use for each page.
 
 ![](http://staceyapp.com/images/projects-contents-file.png)
 ![](http://staceyapp.com/images/template-selected.png)
 
 ## How variables are created:
 1. Browser hits `http://yourdomain.com/?/about/`.
-2. Stacey reads the appropriate content file `/content/3.about/content.txt`.
+2. Stacey reads the appropriate content file `/content/3.about/content.yaml`.
 
     ```yaml
     title: About Title
-    ---
-    content: 
+
+    content: | 
       Lorem ipsum.
     ```
 
@@ -59,41 +59,23 @@ becomes this html:
 ```
 
 ## Content file format
-The content files all follow a standard format; each key is followed by a :, a value and three hyphens (---) to close the value.
+The content files all follow a standard format; each key is followed by a : and then your value.
 
  ```yaml
- key: value 
- ---
+ key: value
  ```
 
 The keys match up with variable markers in the template files which get replaced with the contents of the value. You can create as many of your own keys as you need.
-
-### Keys
-A key may only contain the following characters: `abcdefghijklmnopqrstuvwxyz0123456789_`
-
-Essentially, lowercase latin alphanumeric characters and underscores.
-Or, for the more technically inclined, anything which can be matched by the following regular expression: `/[a-z0-9_]+?:/`
 
 A standard content file looks something like this:
 
  ```yaml
  title: The Test Project 1
- ---
+
  date: 2009, June
- ---
- content: 
+
+ content: |
    Lorem ipsum dolor...
- ```
-
-### Separating Keys & Values
-Each value should be followed by a line containing only a hyphen character (although the parser is forgiving of any accidental tabs or spaces).
-
-The hyphen is optional on the last key/value pair.
-
- ```yaml
- title:  The Test Project 1
- ---
- date: ...
  ```
 
 ### Empty Values
@@ -101,7 +83,7 @@ If you want one of the values to be empty, leave a space after the colon.
 
  ```yaml
  title: 
- ---
+
  date: ...
  ```
 
@@ -112,39 +94,48 @@ It will output the relative path to the containing folder of the current page.
 
 _ie. `../content/4.projects/10.project-1/`_
 
+Standard usage, looks something like this:
+
+```
+content: |
+  An example image, which sits in the same folder as this yaml file: <img src="{{ path }}/image01.jpg">
+```
+
 ## page.bypass_cache
 To bypass the cache for a specific page, you can add `bypass_cache: true` to its text file. Any requests to this page will no longer be cached. This is useful for pages which use randomised variables or php code.
 
 ## Markdown
-Any values which contain one or more newline characters (line-breaks) will be parsed as Markdown.
+To use Markdown formatting, your value should be followed by a pipe (|) symbol, a newline and then the following value should be indented by two spaces.
 
-Within the following example, @title will come through as plain text, while @content will be parsed as Markdown.
+Within the following example, `title` will come through as plain text, while `content` will be parsed as Markdown.
 
 This:
 
  ```yaml
  date: 2009, June
- ---
- content:
-   # Title
-   Lorem ipsum.
+
+ content: |
+    First content paragraph.
+
+    Second content paragraph.
  ```
 
 will become:
 
  ```
  page.date => 2009, June
- page.content => <h1>Title</h1> <p>Lorem ipsum.</p>
+ page.content => <h1>Title</h1> <p>First content paragraph.</p><p>Second content paragraph.</p>
  ```
 
 Because Markdown ignores html, if you prefer, you can use standard markup in place of Markdown. The keys & values mentioned above could just as easily be written out as:
 
  ```yaml
  date: 2009, June
- ---
+
  content:
    <h1>Title</h1>
-   <p>Lorem ipsum.</p>
+   <p>First content paragraph.</p>
+   <p>Second content paragraph.</p>
  ```
 
 ### Markdown References
