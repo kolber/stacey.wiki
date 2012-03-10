@@ -127,4 +127,4 @@ All of your `.yml` files should be encoded using `UTF-8`. In addition to ensurin
 
 Any decent text editor will give you the option to edit and save your YAML files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
 
-You can read more about [yaml](http://en.wikipedia.org/wiki/YAML) & [UTF-8](http://en.wikipedia.org/wiki/Utf-8) encoding on Wikipedia.
+You can read more about [YAML](http://en.wikipedia.org/wiki/YAML) & [UTF-8](http://en.wikipedia.org/wiki/Utf-8) encoding on Wikipedia.
