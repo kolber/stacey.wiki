@@ -6,7 +6,7 @@ Each folder which is to be displayed as a page should have a `.yml` file inside 
 
 ## How variables are created:
 1. Browser hits `http://yourdomain.com/?/about/`.
-2. Stacey reads the appropriate content file `/content/3.about/content.yaml`.
+2. Stacey reads the appropriate content file `/content/3.about/content.yml`.
 
     ```yaml
     title: About Title
@@ -15,7 +15,7 @@ Each folder which is to be displayed as a page should have a `.yml` file inside 
       Lorem ipsum.
     ```
 
-3. Two variables are extracted from the keys & values from within the `.txt` file: `page.title` & `page.content`. These will be available for use within the templates.
+3. Two variables are extracted from the keys & values from within the `.tml` file: `page.title` & `page.content`. These will be available for use within the templates.
 4. Stacey finds the matching template file, in this case, `/templates/content.html`
 5. Stacey replaces the variables in the template and outputs the final html.
 
@@ -74,7 +74,7 @@ Standard usage, looks something like this:
 
 ```
 content: |
-  An example image, which sits in the same folder as this yaml file: <img src="{{ path }}/image01.jpg">
+  An example image, which sits in the same folder as this YAML file: <img src="{{ path }}/image01.jpg">
 ```
 
 ## page.bypass_cache
@@ -83,7 +83,7 @@ To bypass the cache for a specific page, you can add `bypass_cache: true` to its
 ## Markdown
 To use Markdown formatting, your value should be followed by a pipe (|) symbol, a newline and then the following value should be indented by two spaces.
 
-Within the following example, `title` will come through as plain text, while `content` will be parsed as Markdown.
+Within the following example, `date` will come through as plain text, while `content` will be parsed as Markdown.
 
 This:
 
@@ -102,7 +102,7 @@ will become:
 
  ```
  page.date => 2009, June
- page.content => <h2>A Title</h2> <p>First content paragraph.</p><p>Second content paragraph.</p>
+ page.content => <h2>A Title</h2> <p>First content paragraph.</p> <p>Second content paragraph.</p>
  ```
 
 Because Markdown ignores html, if you prefer, you can use standard markup in place of Markdown. The keys & values mentioned above could just as easily be written out as:
@@ -125,6 +125,6 @@ Stacey uses [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/
 ## Text file encoding
 All of your `.yml` files should be encoded using `UTF-8`. In addition to ensuring no strange characters are inserted which could break stacey’s rendering engine, this will also allow you to use special characters such as `ö`, `—` or double-byte characters such as `照` or `ラ`.
 
-Any decent text editor will give you the option to edit and save your yaml files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
+Any decent text editor will give you the option to edit and save your YAML files as UTF-8, so google should be able to provide answers on how to do this with your editor of choice.
 
 You can read more about [yaml](http://en.wikipedia.org/wiki/YAML) & [UTF-8](http://en.wikipedia.org/wiki/Utf-8) encoding on Wikipedia.
