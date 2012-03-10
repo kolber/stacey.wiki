@@ -59,9 +59,9 @@ A standard content file looks something like this:
 
 ### The YAML format
 
-Content files are all parsed as YAML.
+The above examples are only the simplest usage of YAML, the format itself is very powerful, so it is worth reading more about its capabilities.
 
-[The YAML cookbook for Ruby](http://yaml.org/YAML_for_ruby.html) gives an nice overview of the capabilities of the YAML format.
+[The YAML cookbook for Ruby](http://yaml.org/YAML_for_ruby.html) gives an nice overview of the possibilities that YAML affords (although the example outputs are all written as ruby).
 
 ## path
 Additionally, the `path` variable is exposed to your content files, which is useful for linking to assets within the current folder.
