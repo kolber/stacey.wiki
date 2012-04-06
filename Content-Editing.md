@@ -15,7 +15,7 @@ Each folder which is to be displayed as a page should have a `.yml` file inside 
       Lorem ipsum.
     ```
 
-3. Two variables are extracted from the keys & values from within the `.tml` file: `page.title` & `page.content`. These will be available for use within the templates.
+3. Two variables are extracted from the keys & values from within the `.yml` file: `page.title` & `page.content`. These will be available for use within the templates.
 4. Stacey finds the matching template file, in this case, `/templates/content.html`
 5. Stacey replaces the variables in the template and outputs the final html.
 
