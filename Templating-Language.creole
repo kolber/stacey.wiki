@@ -140,28 +140,35 @@ In the below example, the {{{page}}} variable is will be set to the context of t
 
 === slice ===
  ```
+  
  ```
 
 === sortby ===
  ```
+  
  ```
 
 === sortbydate ===
  ```
+  
  ```
 
 === resize_path ===
  ```
+  
  ```
 
 === absolute ===
  ```
+  
  ```
 
 === var_dumper ===
  ```
+  
  ```
 
 === var_dumper_pre ===
  ```
+  
  ```
