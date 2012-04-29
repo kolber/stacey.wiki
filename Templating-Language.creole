@@ -154,6 +154,10 @@ In the below example, the {{{page}}} variable is will be set to the context of t
  ```
  ```
 
+=== absolute ===
+ ```
+ ```
+
 === var_dumper ===
  ```
  ```
