@@ -6,7 +6,7 @@ In addition, any variables defined in {{{ /content/_shared.yml }}} are available
 These are created for each page within the site.
 
 |{{{ page.root_path }}} |Will output a relative path from the current page to the root of the site. ie. in {{{ /projects/project-name/ }}} {{{ page.root_path }}} will contain {{{ ../../ }}}.
-|{{{ page.thumb }}} |Outputs the relative url to the thumbnail for this page (if a file named {{{ thumb.jpg }}}, {{{ thumb.gif }}} or {{{ thumb.png }}} exists with the page folder).
+|{{{ page.thumb }}} |Outputs the thumbnail (as an image) for this page (if a file named {{{ thumb.jpg }}}, {{{ thumb.gif }}} or {{{ thumb.png }}} exists with the page folder). Access the url with {{{ page.thumb.url }}}.
 |{{{ page.url }}} |Outputs the relative path to this page from the page currently being viewed (ie. {{{ ../../projects/project-1 }}} ).
 |{{{ page.permalink }}} |Outputs the absolute url path of the current page (ie. {{{ projects/project-1 }}} ).
 |{{{ page.slug }}} |Outputs the slug of the current page (ie. {{{ project-1 }}} ).
