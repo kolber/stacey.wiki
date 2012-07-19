@@ -80,9 +80,14 @@ To include a partial in your template, you use the following syntax:
 {% include 'partials/navigation/children.html' %}
 ```
 
-You can also pass specific named variables through to the partial template:
+You can also pass specific named variables and collections through to the partial template:
 ```jinja
-{# pass the 'children' variable through to the template #}
+{# pass the 'child' variable through to the template #}
+{% for child in page.children %}
+{% include 'partials/navigation/child.html' with { 'page': child } %}
+{% endfor %}
+
+{# pass the 'children' collection through to the template #}
 {% set children = page.children %}
 {% include 'partials/navigation/children.html' with children %}
 ```
