@@ -10,9 +10,9 @@ To include a partial, use the following code
 **PathToFile** can be a path to any file inside a folder structure within **/templates/partials**. You can have multiple partials with the same name if they are located in different folders. 
 
 ## Partial Nesting
-Partials references can also be nested within other partials. So, an example partial that checks for page assets could include other partials:
+Partials references can also be nested within other partials. The following is part of the default media.html partial that checks for various page assets and includes other partials.
 
-this file can be found in **/templates/partials/assets/media.html**
+This excerpt of code is found in **/templates/partials/assets/media.html**
 
 ```
 {% if page.images %}
