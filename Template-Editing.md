@@ -26,7 +26,7 @@ All of the templates sit within the `/templates` folder. Partial templates sit w
 Read more about how partials work.
 
 ### Template assignment
-Templates are assigned to pages based off the name of the .txt file within the page’s folder. If no matches are found, stacey will look for a template named `default.html`.
+Templates are assigned to pages based off the name of the .yml file within the page’s folder. If no matches are found, stacey will look for a template named `default.html`.
 
 > ie. if the `/content/2.contact-me/` folder’s `.yml` file is named `contact-page.yml`, it will look for a matching template within the `/templates/` folder, finding one named `contact-page.html`.
 
