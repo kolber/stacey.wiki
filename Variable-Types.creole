@@ -1,5 +1,5 @@
 There are three type of variables within stacey’s templating system:
 
-|[[Variables]] |Constructed from the contents of the page’s {{{.txt}}} file and supplemented by stacey.
+|[[Variables]] |Constructed from the contents of the page’s {{{.yml}}} file and supplemented by stacey.
 |[[Collections]] |Collections of assets or pages that can be looped over.
 |[[Partials]] |shorthand reference to include files from within the {{{/templates/partials}}} directory.
