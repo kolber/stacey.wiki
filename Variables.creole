@@ -21,6 +21,7 @@ These are created for each page within the site.
 |{{{ page.domain_name }}} |Will output the domain name of the current site (ie. {{{ staceyapp.com }}}).
 |{{{ page.base_url }}} |Will output the domain name & folder path stacey is running from (ie. {{{ staceyapp.com/stacey }}}).
 |{{{ page.site_updated }}} |Will output the date the site was last edited in the RFC 3339 format (ie. {{{ 2009-12-12T17:34:23+11:00 }}}).
+|{{{ page.template_name }}} |Will output name of the template used in the current page. (ie. {{{ project }}}).
 |{{{ page.updated }}} |Will output the date the current page was last edited in the RFC 3339 format (ie. {{{ 2009-12-12T17:34:23+11:00 }}}).
 |{{{ page.stacey_version }}} |Will output the version of stacey you are running (ie. {{{ 3.0 }}}).
 
