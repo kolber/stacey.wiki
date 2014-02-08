@@ -78,7 +78,7 @@ content: |
 ```
 
 ## page.bypass_cache
-To bypass the cache for a specific page, you can add `bypass_cache: true` to its text file. Any requests to this page will no longer be cached. This is useful for pages which use randomised variables or php code.
+To bypass the cache for a specific page, you can add `bypass_cache: true` to its text file. Any requests to this page will no longer be cached. This is useful for pages which use randomised variables, php code or are secured with `password_protect`.
 
 ## Markdown
 To use Markdown formatting, your value should be followed by a pipe (|) symbol, a newline and then the following value should be indented by two spaces.
