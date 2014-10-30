@@ -1,7 +1,6 @@
 Put your snippets here.
 <hr>
-# Recursive menu
-<hr>
+## Recursive menu
 By @mjau-mjau
 
 Just wanted to share a snippet for creating a recursive menu in Stacey 3.* with Twig. Simply create a partial template partials/root-menu.html:
