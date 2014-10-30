@@ -21,3 +21,4 @@ There are a few simple portfolio-style templates provided to give an idea of how
 ## [[Collections]]
 ## [[Partials]]
 # [[RSS, Atom and JSON]]
+# [[Snippets]]
